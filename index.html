@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Kumar | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">Prince Portfolio</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section container">
+        <div class="hero-content">
+            <p class="greeting">Hello 👋</p>
+            <h1 class="hero-title">I'm <span class="highlight">Prince Kumar</span></h1>
+            <p class="hero-subtitle">Information Technology Student</p>
+            <div class="typing-container">
+                <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+            </div>
+            <p class="hero-description">
+                I am an Information Technology undergraduate passionate about Java Development, Artificial Intelligence, Machine Learning, and Full Stack Web Development. I enjoy building real-world projects and continuously learning new technologies.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Download Resume <i class="fas fa-download"></i></a>
+                <a href="contact.html" class="btn btn-secondary">Contact Me <i class="fas fa-paper-plane"></i></a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="image-wrapper float-animation">
+                <img src="images/hero.png" alt="Developer Illustration" class="hero-img" onerror="this.onerror=null; this.src='https://illustrations.popsy.co/purple/programmer.svg';">
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section class="section container">
+        <div class="card glassmorphism objective-card highlight-border">
+            <div class="section-header">
+                <h2><i class="fas fa-bullseye"></i> Career Objective</h2>
+            </div>
+            <p class="objective-text">
+                "My goal is to become a Software Engineer specializing in Artificial Intelligence, Machine Learning, and Full Stack Development while contributing to impactful real-world software solutions."
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="section container">
+        <div class="section-header">
+            <h2>Technical Skills</h2>
+            <p>Core competencies and technologies I work with</p>
+        </div>
+        <div class="grid grid-4">
+            <div class="card skill-card hover-glow">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h3>Java</h3>
+            </div>
+            <div class="card skill-card hover-glow">
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="card skill-card hover-glow">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h3>Python</h3>
+            </div>
+            <div class="card skill-card hover-glow">
+                <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                <h3>Machine Learning</h3>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="about.html#skills" class="btn btn-secondary">View All Skills <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section container">
+        <div class="section-header">
+            <h2>Featured Projects</h2>
+            <p>Recent work and personal developments</p>
+        </div>
+        <div class="grid grid-2">
+            <!-- Project 1 -->
+            <div class="card project-card hover-lift">
+                <div class="project-header">
+                    <i class="fas fa-heartbeat project-icon"></i>
+                    <h3>Health Advice System</h3>
+                </div>
+                <p class="project-desc">
+                    A responsive healthcare recommendation website providing instant health guidance and lifestyle suggestions based on symptoms.
+                </p>
+                <div class="tech-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="card project-card hover-lift">
+                <div class="project-header">
+                    <i class="fas fa-newspaper project-icon"></i>
+                    <h3>Fake News Detection</h3>
+                </div>
+                <p class="project-desc">
+                    Machine learning model detecting fake news using Natural Language Processing (NLP) techniques with a Streamlit interface.
+                </p>
+                <div class="tech-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Scikit-Learn</span>
+                    <span class="tag">Streamlit</span>
+                </div>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="about.html#projects" class="btn btn-secondary">Explore All Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Prince Kumar</h3>
+                <p>Information Technology Student</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:pk5826834@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Prince Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
